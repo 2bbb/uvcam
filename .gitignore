@@ -1,0 +1,5 @@
+.venv/
+build/
+pics/
+__pycache__/
+.DS_Store
