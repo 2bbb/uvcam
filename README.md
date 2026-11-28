@@ -59,3 +59,9 @@ Zoom 等で普通のカメラとして使いたい場合は、OBS に `/stream` 
 2 回目以降の起動では magic の書き込みがタイムアウトすることがあるが、そのままでもストリームは始まる。
 
 参考: [hbens/geek-szitman-supercamera](https://github.com/hbens/geek-szitman-supercamera) (CC0)
+
+## ライセンス
+
+MIT（[LICENSE](LICENSE)）。同梱・リンクしているものはそれぞれのライセンスに従う:
+Syphon-Framework（BSD 系、`third_party/Syphon-Framework/License.txt`）、libusb（LGPL-2.1、SuperCam.app に静的リンク）。
+プロトコルの知見は [hbens/geek-szitman-supercamera](https://github.com/hbens/geek-szitman-supercamera)（CC0）による。
